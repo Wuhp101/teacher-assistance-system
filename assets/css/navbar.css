@@ -1,0 +1,29 @@
+.top-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding: 0 20px;
+  z-index: 40;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  background: rgba(255,255,255,0.6);
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+}
+.top-navbar .brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.top-navbar .logo{
+  width:40px;height:40px;border-radius:8px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;
+}
+.top-navbar .title{ font-size:18px; font-weight:600; color:#0f172a; }
+.top-navbar .nav-actions .icon-btn{
+  background:transparent;border:0;padding:8px;font-size:18px;
+}
+.top-navbar .nav-actions{ display:flex; gap:8px; align-items:center; }
